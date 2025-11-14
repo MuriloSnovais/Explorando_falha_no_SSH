@@ -1,1 +1,16 @@
-# Explorando_falha_no_SSH
+# Explorando falha no SSH
+
+![1](images/Maquina_vulneravel.png)
+![2](images/Iniciando_metasploit.png)
+![3](images/Pesquisando_vulnerabilidade_SSH.png)
+![4](images/Usando_vulnerabilidade.png)
+![5](images/Vendo_informações_para_funcionamento_da_vulnerabilidae.png)
+![6](images/selecionando_RHOST.png)
+![7](images/escolhendo_arquivos_de_senha_e_usuario.png)
+![8](images/inciando_exploit_e_tendo_acesso_com_brute_force.png)
+![9](images/vendo_sessoes_abertas.png)
+![10](images/selecionando_sessao.png)
+![11](images/acesso_a_maquina_vulneravel.png)
+![12](images/criando_um_arquivo_de_senha_na_maquina_vulneravel.png)
+![13](images/vendo_arquivo_com_senha_pela_maquina_invasora.png)
+![14](images/lendo_arquivo_de_senha.png)
